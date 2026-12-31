@@ -193,7 +193,12 @@ const SITE_DATA = {
       subtitle: "Ending 2026 with my favorite gift",
       emoji: "🎄",
       photos: [
-        { src: "", caption: "Ready to welcome 2027 with you! 🎆", date: "Dec 2026" }
+        { src: "images/dec-1.jpg", caption: "That cute grumpy look still melts my heart 🥰💕", date: "Dec 2026" },
+        { src: "images/dec-2.jpg", caption: "Holiday mall date & convex mirror selfie 🎄✨", date: "Dec 2026" },
+        { src: "images/dec-3.jpg", caption: "Still looking at you the exact same way, bebe 🥹💖", date: "Dec 2026" },
+        { src: "images/dec-4.jpg", caption: "Matching sage green & cute ride-home selfies 🌿💋", date: "Dec 2026" },
+        { src: "images/dec-5.jpg", caption: "Merry Christmas! You're still my favorite gift 🎁🎄", date: "Dec 25, 2026" },
+        { src: "images/dec-6.jpg", caption: "Ending 2026 with cool shades & ready for 2027 with you! 🕶️🎆", date: "Dec 2026" }
       ]
     }
   ]
