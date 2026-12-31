@@ -192,70 +192,57 @@ function renderGallery(filterMonth) {
 
     const monthIndex = SITE_DATA.months.findIndex((m) => m.id === month.id) + 1;
     const monthNum = String(monthIndex).padStart(2, "0");
-    const countText =
-      month.photos.length === 1 ? "1 memory" : `${month.photos.length} memories`;
+    const count = month.photos.length;
+    const countText = count === 1 ? "1 photo" : `${count} photos`;
 
     block.innerHTML = `
       <div class="month-block-header">
         <div class="month-title-group">
           <div class="month-emoji-badge" aria-hidden="true">${monthNum}</div>
           <div>
-            <h3 class="month-name">${month.name} 2026</h3>
+            <h3 class="month-name">${month.name}</h3>
             <p class="month-subtitle">${month.subtitle}</p>
           </div>
         </div>
         <span class="month-count-pill">${countText}</span>
       </div>
-      <div class="polaroid-grid"></div>
+      <div class="photo-grid" data-count="${count}"></div>
     `;
 
-    const grid = block.querySelector(".polaroid-grid");
+    const grid = block.querySelector(".photo-grid");
 
     month.photos.forEach((photo, idx) => {
       const globalIndex = flatPhotos.findIndex(
         (p) => p.monthId === month.id && p.photoNumber === idx + 1
       );
 
-      const tilts = [-1.8, 1.4, -1.1, 1.8, -0.8, 1.1];
-      const tilt = tilts[(idx + month.name.length) % tilts.length];
-
-      const card = document.createElement("div");
-      card.className = "polaroid-card";
-      card.style.setProperty("--tilt", `${tilt}deg`);
-      card.tabIndex = 0;
-      card.setAttribute("role", "button");
-      card.setAttribute("aria-label", `Open ${month.name} photo: ${photo.caption}`);
+      const tile = document.createElement("div");
+      tile.className = "photo-tile";
+      tile.tabIndex = 0;
+      tile.setAttribute("role", "button");
+      tile.setAttribute("aria-label", `View ${month.name} photo ${idx + 1}`);
 
       const fitClass = photo.fit === "contain" ? ' class="fit-contain"' : "";
       const mediaHTML = photo.src
-        ? `<img src="${photo.src}" alt="${escapeHTML(photo.caption)}"${fitClass} loading="lazy" />`
+        ? `<img src="${photo.src}" alt="${month.name} 2026 memory ${idx + 1}"${fitClass} loading="lazy" />`
         : `
           <div class="photo-placeholder">
-            <span class="ph-bow">🎀</span>
-            <span class="ph-title">${month.name} Memory #${idx + 1}</span>
-            <span class="ph-sub">Ready for your cute photo!</span>
+            <span class="ph-title">${month.name} #${idx + 1}</span>
           </div>
         `;
 
-      card.innerHTML = `
-        <div class="polaroid-tape" aria-hidden="true"></div>
-        <div class="polaroid-frame">${mediaHTML}</div>
-        <div class="polaroid-caption-wrap">
-          <p class="polaroid-caption">${escapeHTML(photo.caption)}</p>
-          ${photo.date ? `<span class="polaroid-date">${escapeHTML(photo.date)}</span>` : ""}
-        </div>
-      `;
+      tile.innerHTML = `<div class="photo-tile-frame">${mediaHTML}</div>`;
 
       const openThis = () => openLightbox(globalIndex);
-      card.addEventListener("click", openThis);
-      card.addEventListener("keydown", (e) => {
+      tile.addEventListener("click", openThis);
+      tile.addEventListener("keydown", (e) => {
         if (e.key === "Enter" || e.key === " ") {
           e.preventDefault();
           openThis();
         }
       });
 
-      grid.appendChild(card);
+      grid.appendChild(tile);
     });
 
     container.appendChild(block);
@@ -501,8 +488,9 @@ function updateLightboxContent() {
   }
 
   monthEl.textContent = item.monthId === "bonus" ? "More of Us" : `${item.monthName} 2026`;
-  dateEl.textContent = item.date || "";
-  captionEl.textContent = item.caption;
+  dateEl.textContent = "";
+  captionEl.textContent = item.monthId === "aug" ? item.caption : "";
+  captionEl.style.display = captionEl.textContent ? "block" : "none";
 }
 
 /* ============================================================
