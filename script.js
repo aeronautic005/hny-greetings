@@ -21,8 +21,8 @@ document.addEventListener("DOMContentLoaded", () => {
    ============================================================ */
 function initFloatingCharms() {
   const container = document.getElementById("floating-charms");
-  const charms = ["🎀", "💖", "✨", "🌸", "🍓", "💕", "⭐"];
-  const count = 18;
+  const charms = ["🎀", "💖", "🌸", "🍓", "💕"];
+  const count = 14;
 
   for (let i = 0; i < count; i++) {
     const el = document.createElement("span");
