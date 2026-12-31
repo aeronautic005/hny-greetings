@@ -11,12 +11,13 @@ const SITE_DATA = {
   newYearTarget: "2027-01-01T00:00:00+08:00",
 
   letter: {
-    salutation: "My Dearest Fio (my sweetest bebe),",
+    salutation: "hi babyyyy, happy newww yearrrr!!!",
     paragraphs: [
-      "Happy New Year, baby! As 2026 comes to a close, I just wanted to make something special for you to look back on all the little moments we shared this year.",
-      "Every single month with you has been my favorite chapter. Thank you for the laughs, the late-night talks, the cute dates, your endless patience, and for simply being you. You make even the most ordinary days feel magical.",
-      "Going into 2027, my biggest wish is to keep making more memories with you, holding your hand through every high and low, and loving you even more each day.",
-      "Here’s to another year of us, bebe. I love you so, so much! 🎀💕"
+      "this year for me is nothing and unfilled without you, i wouldn't even survive this year without you being by my side. i'm sorry sa lahat ng pagkukulang ko sa relationship natin throughout the year, i promise na mas magiging mabuti pa kong partner for you — i promise na baguhin lahat pa ng mga pagkakamali kong nagagawa sayo.",
+      "kaya thank you talaga sa lahat, sa pag-intindi mo sa akin, sa walang sawang pagpapatawad mo sa akin, at kahit sa mga panahong hirap na hirap tayo — nandito ka pa rin sa tabi ko kasama ka. thank you sa pag stay, sa love na binibigay mo sa akin, sa care, sa lahat ng advise, at sa kung ano man na pinaparamdam mo sa akin na hindi ko na maiisa isa pa.",
+      "you are really a blessing to me baby, palagi kong ipagpapasalamat kay Lord yung buhay mo, ibinigay ka Niya sa akin, at yung relationship na na-build natin throughout all the years na magkasama tayo. i pray na bigyan at buhusan ka pa ni Lord ng more blessings, even sa family mo. i pray na ingatan ka ni Lord palagi at i-guide kung ano mang mga gagawin mo pa sa life mo, surrender mo lang lahat kay Lord and let His will be done always.",
+      "di ko na siguro papahabain to kasi late ko na to nagawa and aayusin ko pa itsura ng website na to hehehehe (halatang clutch e no). andami ko pang gustong sabihin sayo baby, pero ayonnnn. thankkk youuu for everythinggg, i'm really blessed na i will start again another year with you. more years to come with my babyyyy mwhehehe.",
+      "happy newww yearrr againnn, mahal koooo. stay magandaaaa, stay with meeee (emeee HAHAHAHAHAHAHA), stay matalino, and stay being faithful to our God. I LOVEEE YOUUU ALWAYSSSS AND FOREVERRRRR, ENJOY NEW YEAR WITH YOUR FAM. MWAAA MWAAAA, MAHAL NA MAHAL KITAAA. 🩷🫶"
     ],
     signOff: "Forever yours,",
     signature: "Your Baby 💕"
