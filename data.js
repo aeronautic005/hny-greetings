@@ -6,7 +6,7 @@
 const SITE_DATA = {
   recipientName: "Fio",
   petName: "bebe",
-  senderName: "Your Baby",
+  senderName: "Kiel",
   // Target midnight in local time (+08:00)
   newYearTarget: "2027-01-01T00:00:00+08:00",
 
@@ -20,7 +20,7 @@ const SITE_DATA = {
       "happy newww yearrr againnn, mahal koooo. stay magandaaaa, stay with meeee (emeee HAHAHAHAHAHAHA), stay matalino, and stay being faithful to our God. I LOVEEE YOUUU ALWAYSSSS AND FOREVERRRRR, ENJOY NEW YEAR WITH YOUR FAM. MWAAA MWAAAA, MAHAL NA MAHAL KITAAA. 🩷🫶"
     ],
     signOff: "Forever yours,",
-    signature: "Your Baby 💕"
+    signature: "Kiel"
   },
 
   wishes: [
