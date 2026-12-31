@@ -156,7 +156,9 @@ const SITE_DATA = {
       subtitle: "Sweet memories & silly selfies",
       emoji: "🧸",
       photos: [
-        { src: "", caption: "Love this photo of us so much", date: "Sep 2026" }
+        { src: "images/sep-1.jpg", caption: "Cozy vintage vibes & silly tongue-out selfie 😜💕", date: "Sep 2026" },
+        { src: "images/sep-2.jpg", caption: "Egg drop & fries date — always having a good time with you 🥪🍟", date: "Sep 2026" },
+        { src: "images/sep-3.jpg", caption: "Laptop Quad Cam goofiness with my bebe 💻🎀", date: "Sep 2026" }
       ]
     },
     {
