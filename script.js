@@ -392,12 +392,12 @@ function initHugCounter() {
   const msgEl = document.getElementById("hug-message");
 
   const sweetMessages = [
-    "Sending the biggest New Year hug to my bebe! 🎀",
-    "1,000 kisses for Fio! 💋✨",
-    "Happy 2027, baby! I love you so much! 💖",
-    "Forever my favorite person in the whole world 🌸",
-    "Extra tight cuddle delivered to Fio! 🧸💕",
-    "You make my whole heart smile, bebe! ✨"
+    "Sending the biggest New Year hug to my bebe!",
+    "1,000 kisses for Fio!",
+    "Happy 2027, baby! I love you so much!",
+    "Forever my favorite person in the whole world.",
+    "Extra tight cuddle delivered to Fio!",
+    "You make my whole heart smile, bebe!"
   ];
 
   let count = 0;
