@@ -201,5 +201,23 @@ const SITE_DATA = {
         { src: "images/dec-6.jpg", caption: "Ending 2026 with cool shades & ready for 2027 with you! 🕶️🎆", date: "Dec 2026" }
       ]
     }
+  ],
+
+  // Bonus uncategorized memories displayed around the Love Letter!
+  bonusPhotos: [
+    { src: "images/extra-1.jpg", caption: "Silly sunglasses & sweetest smile 😎💕" },
+    { src: "images/extra-2.jpg", caption: "Phone-in-a-phone cute lunch date 📸🍽️" },
+    { src: "images/extra-3.jpg", caption: "Always my favorite person across the table 🌼💖" },
+    { src: "images/extra-4.jpg", caption: "Matching white & big happy grins 🤍✨" },
+    { src: "images/extra-5.jpg", caption: "My pretty bebe & my silly pout 🎀" },
+    { src: "images/extra-6.jpg", caption: "Movie date cuddles with you 🎬💕" },
+    { src: "images/extra-7.jpg", caption: "Shopping strolls & cute pouts 🛍️💖" },
+    { src: "images/extra-8.jpg", caption: "Picking you up & carrying your bags forever 🧳💕" },
+    { src: "images/extra-9.jpg", caption: "Kissies & dimples — our signature combo 💋✨" },
+    { src: "images/extra-10.jpg", caption: "Chin-rest twin pose with my baby 🥹🎀" },
+    { src: "images/extra-11.jpg", caption: "Sanrio & plushie store mirror selfie 🧸💖" },
+    { src: "images/extra-12.jpg", caption: "Head pats for my cute grumpy bebe 🤍" },
+    { src: "images/extra-13.jpg", caption: "Sweet night-out kisses under the fairy lights ✨💋" },
+    { src: "images/extra-14.jpg", caption: "Forever smiling right beside you, Fio 💕🎀" }
   ]
 };

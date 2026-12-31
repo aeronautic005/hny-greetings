@@ -9,6 +9,7 @@ document.addEventListener("DOMContentLoaded", () => {
   renderGallery("all");
   renderMonthFilters();
   renderLetter();
+  renderBonusRibbons();
   renderWishes();
   initHugCounter();
   initLightbox();
@@ -135,6 +136,19 @@ function buildFlatPhotos() {
       });
     });
   });
+
+  if (Array.isArray(SITE_DATA.bonusPhotos)) {
+    SITE_DATA.bonusPhotos.forEach((photo, idx) => {
+      flatPhotos.push({
+        ...photo,
+        date: photo.date || "2026 Bonus Memory",
+        monthId: "bonus",
+        monthName: "More of Us",
+        monthEmoji: "💖",
+        photoNumber: idx + 1
+      });
+    });
+  }
 }
 
 function renderMonthFilters() {
@@ -272,6 +286,64 @@ function renderLetter() {
 
   signOffEl.textContent = SITE_DATA.letter.signOff;
   signatureEl.textContent = SITE_DATA.letter.signature;
+}
+
+/* ============================================================
+   5B. BONUS MEMORIES RIBBONS AROUND THE LETTER
+   ============================================================ */
+function renderBonusRibbons() {
+  const photos = SITE_DATA.bonusPhotos || [];
+  if (!photos.length) return;
+
+  const topTrack = document.getElementById("bonus-ribbon-top");
+  const bottomTrack = document.getElementById("bonus-ribbon-bottom");
+  if (!topTrack || !bottomTrack) return;
+
+  const mid = Math.ceil(photos.length / 2);
+  const topPhotos = photos.slice(0, mid);
+  const bottomPhotos = photos.slice(mid);
+
+  const buildCards = (list, offset) => {
+    const tilts = [-2.5, 2.2, -1.8, 2.6, -2.1, 1.7, -1.4];
+    // Duplicate list once so CSS infinite marquee loops seamlessly
+    const doubled = [...list, ...list];
+    return doubled.map((photo, i) => {
+      const realIdx = offset + (i % list.length);
+      const globalIndex = flatPhotos.findIndex(
+        (p) => p.monthId === "bonus" && p.photoNumber === realIdx + 1
+      );
+
+      const card = document.createElement("div");
+      card.className = "mini-polaroid";
+      card.style.setProperty("--tilt", `${tilts[i % tilts.length]}deg`);
+      card.tabIndex = 0;
+      card.setAttribute("role", "button");
+      card.setAttribute("aria-label", `Open bonus memory: ${photo.caption}`);
+      card.innerHTML = `
+        <div class="mini-polaroid-tape" aria-hidden="true"></div>
+        <div class="mini-polaroid-frame">
+          <img src="${photo.src}" alt="${escapeHTML(photo.caption)}" loading="lazy" />
+        </div>
+        <p class="mini-polaroid-caption">${escapeHTML(photo.caption)}</p>
+      `;
+
+      const openThis = () => openLightbox(globalIndex);
+      card.addEventListener("click", openThis);
+      card.addEventListener("keydown", (e) => {
+        if (e.key === "Enter" || e.key === " ") {
+          e.preventDefault();
+          openThis();
+        }
+      });
+
+      return card;
+    });
+  };
+
+  topTrack.innerHTML = "";
+  bottomTrack.innerHTML = "";
+  buildCards(topPhotos, 0).forEach((el) => topTrack.appendChild(el));
+  buildCards(bottomPhotos, mid).forEach((el) => bottomTrack.appendChild(el));
 }
 
 /* ============================================================

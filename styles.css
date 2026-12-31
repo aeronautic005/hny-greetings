@@ -828,6 +828,112 @@ body.no-scroll {
   position: relative;
   z-index: 1;
   padding: 20px 0 36px;
+  overflow: hidden;
+}
+
+/* Bonus Memories Drifting Polaroid Ribbons around the Letter */
+.bonus-ribbon-wrap {
+  width: 100%;
+  overflow: hidden;
+  padding: 16px 0 26px;
+  margin-bottom: 12px;
+  -webkit-mask-image: linear-gradient(90deg, transparent, #000 7%, #000 93%, transparent);
+  mask-image: linear-gradient(90deg, transparent, #000 7%, #000 93%, transparent);
+}
+
+.bonus-ribbon-bottom-wrap {
+  margin-top: 24px;
+  margin-bottom: 0;
+  padding: 22px 0 14px;
+}
+
+.bonus-ribbon {
+  display: flex;
+  gap: 18px;
+  width: max-content;
+}
+
+.bonus-ribbon.track-left {
+  animation: ribbonScrollLeft 36s linear infinite;
+}
+
+.bonus-ribbon.track-right {
+  animation: ribbonScrollRight 38s linear infinite;
+}
+
+.bonus-ribbon-wrap:hover .bonus-ribbon {
+  animation-play-state: paused;
+}
+
+@keyframes ribbonScrollLeft {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(-50%); }
+}
+
+@keyframes ribbonScrollRight {
+  0% { transform: translateX(-50%); }
+  100% { transform: translateX(0); }
+}
+
+.mini-polaroid {
+  position: relative;
+  width: 176px;
+  flex-shrink: 0;
+  background: var(--white);
+  border: 2.5px solid #f4cadb;
+  border-radius: 14px;
+  padding: 8px 8px 12px;
+  box-shadow: 0 8px 18px rgba(92, 45, 66, 0.1);
+  cursor: pointer;
+  transform: rotate(var(--tilt, -2deg));
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.mini-polaroid:hover {
+  transform: rotate(0deg) translateY(-6px) scale(1.06);
+  box-shadow: 0 14px 26px rgba(255, 59, 107, 0.22);
+  z-index: 4;
+}
+
+.mini-polaroid-tape {
+  position: absolute;
+  top: -8px;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 52px;
+  height: 15px;
+  background: rgba(255, 179, 210, 0.82);
+  border-radius: 3px;
+}
+
+.mini-polaroid-frame {
+  width: 100%;
+  aspect-ratio: 1 / 1;
+  border-radius: 8px;
+  overflow: hidden;
+  background: #fff3f8;
+  border: 1.5px solid #ffe0ec;
+}
+
+.mini-polaroid-frame img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.mini-polaroid-caption {
+  margin-top: 7px;
+  font-family: "Caveat", cursive;
+  font-size: 1.05rem;
+  font-weight: 700;
+  color: var(--ink);
+  text-align: center;
+  line-height: 1.15;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
 }
 
 .stationery-card {
