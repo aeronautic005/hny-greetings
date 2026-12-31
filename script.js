@@ -290,10 +290,10 @@ function renderBonusRibbons() {
   const bottomPhotos = photos.slice(mid);
 
   const buildCards = (list, offset) => {
-    const tilts = [-2.5, 2.2, -1.8, 2.6, -2.1, 1.7, -1.4];
-    // Duplicate list once so CSS infinite marquee loops seamlessly
-    const doubled = [...list, ...list];
-    return doubled.map((photo, i) => {
+    // Repeat 4x (2 full halves) so even ultra-wide screens have zero empty gap
+    const half = [...list, ...list];
+    const trackItems = [...half, ...half];
+    return trackItems.map((photo, i) => {
       const realIdx = offset + (i % list.length);
       const globalIndex = flatPhotos.findIndex(
         (p) => p.monthId === "bonus" && p.photoNumber === realIdx + 1
@@ -301,16 +301,13 @@ function renderBonusRibbons() {
 
       const card = document.createElement("div");
       card.className = "mini-polaroid";
-      card.style.setProperty("--tilt", `${tilts[i % tilts.length]}deg`);
       card.tabIndex = 0;
       card.setAttribute("role", "button");
-      card.setAttribute("aria-label", `Open bonus memory: ${photo.caption}`);
+      card.setAttribute("aria-label", `View bonus memory ${realIdx + 1}`);
       card.innerHTML = `
-        <div class="mini-polaroid-tape" aria-hidden="true"></div>
         <div class="mini-polaroid-frame">
-          <img src="${photo.src}" alt="${escapeHTML(photo.caption)}" loading="lazy" />
+          <img src="${photo.src}" alt="Bonus memory ${realIdx + 1}" loading="lazy" />
         </div>
-        <p class="mini-polaroid-caption">${escapeHTML(photo.caption)}</p>
       `;
 
       const openThis = () => openLightbox(globalIndex);

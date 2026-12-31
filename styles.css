@@ -944,34 +944,34 @@ body.no-scroll {
   overflow: hidden;
 }
 
-/* Bonus Memories Drifting Polaroid Ribbons around the Letter */
+/* Bonus Memories Drifting Photo Ribbons around the Letter */
 .bonus-ribbon-wrap {
   width: 100%;
   overflow: hidden;
-  padding: 16px 0 26px;
-  margin-bottom: 12px;
-  -webkit-mask-image: linear-gradient(90deg, transparent, #000 7%, #000 93%, transparent);
-  mask-image: linear-gradient(90deg, transparent, #000 7%, #000 93%, transparent);
+  padding: 12px 0 22px;
+  margin-bottom: 10px;
+  -webkit-mask-image: linear-gradient(90deg, transparent, #000 6%, #000 94%, transparent);
+  mask-image: linear-gradient(90deg, transparent, #000 6%, #000 94%, transparent);
 }
 
 .bonus-ribbon-bottom-wrap {
-  margin-top: 24px;
+  margin-top: 22px;
   margin-bottom: 0;
-  padding: 22px 0 14px;
+  padding: 18px 0 12px;
 }
 
 .bonus-ribbon {
   display: flex;
-  gap: 18px;
+  gap: 16px;
   width: max-content;
 }
 
 .bonus-ribbon.track-left {
-  animation: ribbonScrollLeft 36s linear infinite;
+  animation: ribbonScrollLeft 48s linear infinite;
 }
 
 .bonus-ribbon.track-right {
-  animation: ribbonScrollRight 38s linear infinite;
+  animation: ribbonScrollRight 50s linear infinite;
 }
 
 .bonus-ribbon-wrap:hover .bonus-ribbon {
@@ -990,42 +990,30 @@ body.no-scroll {
 
 .mini-polaroid {
   position: relative;
-  width: 176px;
+  width: 172px;
   flex-shrink: 0;
   background: var(--white);
-  border: 2.5px solid #f4cadb;
-  border-radius: 14px;
-  padding: 8px 8px 12px;
-  box-shadow: 0 8px 18px rgba(92, 45, 66, 0.1);
+  border: 1.5px solid #ffd4e5;
+  border-radius: 18px;
+  padding: 5px;
+  box-shadow: 0 6px 18px rgba(92, 45, 66, 0.08);
   cursor: pointer;
-  transform: rotate(var(--tilt, -2deg));
-  transition: transform 0.25s ease, box-shadow 0.25s ease;
+  transition: transform 0.25s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.25s ease, border-color 0.25s ease;
 }
 
 .mini-polaroid:hover {
-  transform: rotate(0deg) translateY(-6px) scale(1.06);
-  box-shadow: 0 14px 26px rgba(255, 59, 107, 0.22);
+  transform: translateY(-5px) scale(1.03);
+  border-color: var(--pink-strong);
+  box-shadow: 0 14px 26px rgba(255, 59, 107, 0.18);
   z-index: 4;
-}
-
-.mini-polaroid-tape {
-  position: absolute;
-  top: -8px;
-  left: 50%;
-  transform: translateX(-50%);
-  width: 52px;
-  height: 15px;
-  background: rgba(255, 179, 210, 0.82);
-  border-radius: 3px;
 }
 
 .mini-polaroid-frame {
   width: 100%;
   aspect-ratio: 1 / 1;
-  border-radius: 8px;
+  border-radius: 13px;
   overflow: hidden;
-  background: #fff3f8;
-  border: 1.5px solid #ffe0ec;
+  background: #fff4f8;
 }
 
 .mini-polaroid-frame img {
@@ -1033,53 +1021,26 @@ body.no-scroll {
   height: 100%;
   object-fit: cover;
   display: block;
+  transition: transform 0.35s ease;
 }
 
-.mini-polaroid-caption {
-  margin-top: 7px;
-  font-family: "Caveat", cursive;
-  font-size: 1.05rem;
-  font-weight: 700;
-  color: var(--ink);
-  text-align: center;
-  line-height: 1.15;
-  display: -webkit-box;
-  -webkit-line-clamp: 2;
-  -webkit-box-orient: vertical;
-  overflow: hidden;
+.mini-polaroid:hover .mini-polaroid-frame img {
+  transform: scale(1.05);
 }
 
 .stationery-card {
   position: relative;
-  max-width: 760px;
+  max-width: 740px;
   margin: 0 auto;
   background: var(--white);
-  border: 3.5px solid var(--ink);
-  border-radius: var(--radius-xl);
-  padding: 36px 34px 40px;
-  box-shadow: 0 12px 0 var(--pink-light), var(--shadow-soft);
-  /* Subtle notebook lines */
-  background-image: linear-gradient(transparent 95%, rgba(255, 184, 210, 0.35) 95%);
-  background-size: 100% 34px;
+  border: 2.5px solid var(--ink);
+  border-radius: 28px;
+  padding: 38px 42px 42px;
+  box-shadow: inset 0 0 0 6px #fff3f8, 0 10px 0 var(--pink-light), 0 18px 36px rgba(255, 92, 147, 0.12);
 }
 
 .stationery-tape {
-  position: absolute;
-  top: -14px;
-  width: 90px;
-  height: 26px;
-  background: rgba(255, 158, 196, 0.7);
-  border-radius: 5px;
-}
-
-.tape-left {
-  left: 34px;
-  transform: rotate(-6deg);
-}
-
-.tape-right {
-  right: 34px;
-  transform: rotate(6deg);
+  display: none;
 }
 
 .stationery-header {
@@ -1088,9 +1049,9 @@ body.no-scroll {
   align-items: center;
   justify-content: space-between;
   gap: 12px;
-  margin-bottom: 24px;
-  padding-bottom: 16px;
-  border-bottom: 2.5px dashed var(--pink-mid);
+  margin-bottom: 26px;
+  padding-bottom: 18px;
+  border-bottom: 1.5px solid #ffe0ec;
 }
 
 .stationery-stamp {
