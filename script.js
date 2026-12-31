@@ -21,17 +21,14 @@ document.addEventListener("DOMContentLoaded", () => {
    ============================================================ */
 function initFloatingCharms() {
   const container = document.getElementById("floating-charms");
-  const charms = ["🎀", "💖", "🌸", "🍓", "💕"];
-  const count = 14;
+  const count = 12;
 
   for (let i = 0; i < count; i++) {
     const el = document.createElement("span");
-    el.className = "charm";
-    el.textContent = charms[i % charms.length];
-    el.style.left = `${Math.random() * 96}%`;
-    el.style.fontSize = `${0.95 + Math.random() * 0.9}rem`;
-    el.style.animationDuration = `${12 + Math.random() * 14}s`;
-    el.style.animationDelay = `${-Math.random() * 20}s`;
+    el.className = i % 2 === 0 ? "charm charm-heart" : "charm charm-dot";
+    el.style.left = `${4 + Math.random() * 92}%`;
+    el.style.animationDuration = `${15 + Math.random() * 14}s`;
+    el.style.animationDelay = `${-Math.random() * 22}s`;
     container.appendChild(el);
   }
 }
@@ -89,7 +86,7 @@ function initCountdown() {
 
     if (diff <= 0) {
       gridEl.classList.add("hidden");
-      labelEl.textContent = "🎀 Welcome to our brand new year! 🎀";
+      labelEl.textContent = "Welcome to our brand new year!";
       bannerEl.classList.remove("hidden");
       if (!celebrated) {
         celebrated = true;
@@ -157,14 +154,14 @@ function renderMonthFilters() {
 
   const allBtn = document.createElement("button");
   allBtn.className = "month-tab active";
-  allBtn.textContent = "🎀 All 2026";
+  allBtn.textContent = "All 2026";
   allBtn.dataset.month = "all";
   filtersEl.appendChild(allBtn);
 
   SITE_DATA.months.forEach((month) => {
     const btn = document.createElement("button");
     btn.className = "month-tab";
-    btn.textContent = `${month.emoji} ${month.name.slice(0, 3)}`;
+    btn.textContent = month.name.slice(0, 3);
     btn.dataset.month = month.id;
     filtersEl.appendChild(btn);
   });
@@ -193,19 +190,21 @@ function renderGallery(filterMonth) {
     const block = document.createElement("div");
     block.className = "month-block";
 
+    const monthIndex = SITE_DATA.months.findIndex((m) => m.id === month.id) + 1;
+    const monthNum = String(monthIndex).padStart(2, "0");
     const countText =
       month.photos.length === 1 ? "1 memory" : `${month.photos.length} memories`;
 
     block.innerHTML = `
       <div class="month-block-header">
         <div class="month-title-group">
-          <div class="month-emoji-badge" aria-hidden="true">${month.emoji}</div>
+          <div class="month-emoji-badge" aria-hidden="true">${monthNum}</div>
           <div>
             <h3 class="month-name">${month.name} 2026</h3>
             <p class="month-subtitle">${month.subtitle}</p>
           </div>
         </div>
-        <span class="month-count-pill">🎀 ${countText}</span>
+        <span class="month-count-pill">${countText}</span>
       </div>
       <div class="polaroid-grid"></div>
     `;
@@ -353,7 +352,7 @@ function renderWishes() {
   const grid = document.getElementById("wishes-grid");
   grid.innerHTML = "";
 
-  SITE_DATA.wishes.forEach((wish) => {
+  SITE_DATA.wishes.forEach((wish, idx) => {
     const card = document.createElement("div");
     card.className = "wish-card reveal";
     card.tabIndex = 0;
@@ -363,9 +362,15 @@ function renderWishes() {
     card.innerHTML = `
       <div class="wish-card-inner">
         <div class="wish-face wish-front">
-          <div class="wish-icon">${wish.frontIcon}</div>
+          <div class="wish-bow-badge" aria-hidden="true">
+            <svg viewBox="0 0 80 50" class="wish-bow-svg">
+              <ellipse cx="22" cy="25" rx="18" ry="14" fill="#ff3b6b" stroke="#5c2d42" stroke-width="4" />
+              <ellipse cx="58" cy="25" rx="18" ry="14" fill="#ff3b6b" stroke="#5c2d42" stroke-width="4" />
+              <circle cx="40" cy="25" r="10" fill="#ff6b95" stroke="#5c2d42" stroke-width="4" />
+            </svg>
+          </div>
           <h3 class="wish-front-title">${escapeHTML(wish.frontTitle)}</h3>
-          <span class="wish-tap-hint">Tap to reveal ✨</span>
+          <span class="wish-tap-hint">Tap to reveal</span>
         </div>
         <div class="wish-face wish-back">
           <h3 class="wish-back-title">${escapeHTML(wish.backTitle)}</h3>
@@ -495,7 +500,7 @@ function updateLightboxContent() {
     `;
   }
 
-  monthEl.textContent = `${item.monthEmoji} ${item.monthName} 2026`;
+  monthEl.textContent = item.monthId === "bonus" ? "More of Us" : `${item.monthName} 2026`;
   dateEl.textContent = item.date || "";
   captionEl.textContent = item.caption;
 }

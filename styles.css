@@ -86,10 +86,44 @@ body.no-scroll {
 
 .charm {
   position: absolute;
-  font-size: 1.2rem;
-  opacity: 0.32;
+  opacity: 0.28;
   animation: floatUp linear infinite;
   user-select: none;
+}
+
+.charm-dot {
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: #ff9ec4;
+}
+
+.charm-heart {
+  width: 12px;
+  height: 12px;
+  background: #ffb3d2;
+  transform: rotate(45deg);
+  border-radius: 2px;
+}
+
+.charm-heart::before,
+.charm-heart::after {
+  content: "";
+  position: absolute;
+  width: 12px;
+  height: 12px;
+  background: #ffb3d2;
+  border-radius: 50%;
+}
+
+.charm-heart::before {
+  top: -6px;
+  left: 0;
+}
+
+.charm-heart::after {
+  left: -6px;
+  top: 0;
 }
 
 @keyframes floatUp {
@@ -715,15 +749,18 @@ body.no-scroll {
 }
 
 .month-emoji-badge {
-  width: 46px;
-  height: 46px;
-  border-radius: 16px;
+  width: 44px;
+  height: 44px;
+  border-radius: 14px;
   background: linear-gradient(135deg, #ffe3ef, #ffc2db);
   border: 2.5px solid var(--ink);
   display: flex;
   align-items: center;
   justify-content: center;
-  font-size: 1.4rem;
+  font-family: "Fredoka", sans-serif;
+  font-weight: 700;
+  font-size: 1.1rem;
+  color: var(--ink);
   box-shadow: 0 3px 0 var(--ink);
 }
 
@@ -1155,6 +1192,26 @@ body.no-scroll {
 .wish-front {
   background: linear-gradient(180deg, #ffffff 0%, #ffe8f2 100%);
   box-shadow: 0 8px 0 var(--pink-light);
+}
+
+.stamp-bow-svg {
+  width: 30px;
+  height: auto;
+  margin-bottom: 2px;
+}
+
+.wish-bow-badge {
+  margin-bottom: 10px;
+}
+
+.wish-bow-svg {
+  width: 44px;
+  height: auto;
+}
+
+.finale-bow-svg {
+  width: 48px;
+  height: auto;
 }
 
 .wish-icon {
