@@ -147,7 +147,7 @@ const SITE_DATA = {
       subtitle: "Little moments that mean everything",
       emoji: "🎀",
       photos: [
-        { src: "", caption: "Cutest duo energy ✨", date: "Aug 2026" }
+        { src: "images/aug-1.jpg", caption: "food nalang to hehe, wala tayo piccc e", date: "Aug 2026" }
       ]
     },
     {
