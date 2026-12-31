@@ -167,7 +167,10 @@ const SITE_DATA = {
       subtitle: "Spooky cute & extra sweet",
       emoji: "🍬",
       photos: [
-        { src: "", caption: "No tricks, just the sweetest treat (you!)", date: "Oct 2026" }
+        { src: "images/oct-1.jpg", caption: "Cheesiest grins with my baby 😁💕", date: "Oct 2026" },
+        { src: "images/oct-2.jpg", caption: "Cute pouty kisses in warm lighting 💋✨", date: "Oct 2026" },
+        { src: "images/oct-3.jpg", caption: "Twin glasses, mustache & a pink bow filter 🎀🥸", date: "Oct 2026" },
+        { src: "images/oct-4.jpg", caption: "Abelardo's Café mirror date with my pretty bebe ☕💖", date: "Oct 2026" }
       ]
     },
     {
