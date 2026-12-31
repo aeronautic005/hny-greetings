@@ -213,8 +213,9 @@ function renderGallery(filterMonth) {
       card.setAttribute("role", "button");
       card.setAttribute("aria-label", `Open ${month.name} photo: ${photo.caption}`);
 
+      const fitClass = photo.fit === "contain" ? ' class="fit-contain"' : "";
       const mediaHTML = photo.src
-        ? `<img src="${photo.src}" alt="${escapeHTML(photo.caption)}" loading="lazy" />`
+        ? `<img src="${photo.src}" alt="${escapeHTML(photo.caption)}"${fitClass} loading="lazy" />`
         : `
           <div class="photo-placeholder">
             <span class="ph-bow">🎀</span>

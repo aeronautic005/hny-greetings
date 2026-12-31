@@ -760,6 +760,11 @@ body.no-scroll {
   display: block;
 }
 
+.polaroid-frame img.fit-contain {
+  object-fit: contain;
+  background: #fff3f8;
+}
+
 /* Cute Placeholder Styling (until real photos are dropped in) */
 .photo-placeholder {
   width: 100%;

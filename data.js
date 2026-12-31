@@ -71,8 +71,8 @@ const SITE_DATA = {
       subtitle: "Starting the year sweet with you",
       emoji: "❄️",
       photos: [
-        { src: "", caption: "Our first favorite moment of 2026 💕", date: "Jan 2026" },
-        { src: "", caption: "Already smiling so much with you, bebe", date: "Jan 2026" }
+        { src: "images/jan-1.jpg", caption: "Starting 2026 with the biggest smiles & matching white fits ✌️💕", date: "Jan 2026" },
+        { src: "images/jan-2.jpg", caption: "Our cutest photobooth strip together, bebe 📸🎀", date: "Jan 2026", fit: "contain" }
       ]
     },
     {
