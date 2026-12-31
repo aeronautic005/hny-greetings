@@ -81,8 +81,9 @@ const SITE_DATA = {
       subtitle: "Love month with my favorite person",
       emoji: "💌",
       photos: [
-        { src: "", caption: "My forever Valentine 🎀", date: "Feb 2026" },
-        { src: "", caption: "The cutest date ever", date: "Feb 2026" }
+        { src: "images/feb-1.jpg", caption: "That cute pout & our happiest smiles 💕", date: "Feb 2026" },
+        { src: "images/feb-2.jpg", caption: "Valentine's dinner date with pink flowers for my bebe 💐🎀", date: "Feb 2026" },
+        { src: "images/feb-3.jpg", caption: "Still obsessed with this silly wink, baby 😜💖", date: "Feb 2026" }
       ]
     },
     {
