@@ -25,40 +25,34 @@ const SITE_DATA = {
 
   wishes: [
     {
-      frontIcon: "🎀",
       frontTitle: "Wish #1",
-      backTitle: "More Cute Dates",
-      backText: "More coffee runs, food trips, spontaneous adventures, and matching outfits with you in 2027!"
+      backTitle: "More Little Adventures",
+      backText: "I hope we get to go on more random dates, try new food places, explore somewhere we've never been, and make even the simplest days feel special. I just want more little adventures with you this year."
     },
     {
-      frontIcon: "🌸",
       frontTitle: "Wish #2",
-      backTitle: "Endless Smiles",
-      backText: "I promise to keep making you laugh, hyping you up, and being your #1 fan every single day."
+      backTitle: "More Reasons to Smile",
+      backText: "I hope we never run out of reasons to laugh, even over the smallest and most random things. I want to keep cheering you on, making you smile, and reminding you that someone is always rooting for you."
     },
     {
-      frontIcon: "🍓",
       frontTitle: "Wish #3",
-      backTitle: "Cozy Moments",
-      backText: "More cuddles, movie nights, and quiet moments together where nothing else in the world matters."
+      backTitle: "More Simple Moments",
+      backText: "I hope we get to enjoy more quiet days together, whether it's watching movies, talking about random things, or simply spending time doing nothing. Sometimes, the simplest moments are the ones I want to remember most."
     },
     {
-      frontIcon: "✨",
       frontTitle: "Wish #4",
-      backTitle: "Your Big Dreams",
-      backText: "May 2027 bring you peace, good health, and every single dream your heart is wishing for, bebe."
+      backTitle: "Your Dreams Come True",
+      backText: "More than anything, I hope 2027 becomes a good year for you. I hope you find happiness, stay healthy, have peace of mind, and get closer to everything you've been working and praying for. I'll always be cheering for you."
     },
     {
-      frontIcon: "📸",
       frontTitle: "Wish #5",
-      backTitle: "1,000+ New Photos",
-      backText: "Let's fill up our camera roll with even more silly selfies and unforgettable memories this year!"
+      backTitle: "More Memories to Keep",
+      backText: "I hope our camera rolls get even more chaotic this year. More pictures, silly selfies, random videos, and little moments that we'll look back on someday and smile about. Let's make more memories worth keeping!"
     },
     {
-      frontIcon: "💖",
       frontTitle: "Wish #6",
-      backTitle: "Always Us",
-      backText: "No matter what 2027 brings, I want to face every single day right by your side, Fio."
+      backTitle: "Still Choosing Us",
+      backText: "I know we can't predict everything that 2027 will bring, but I hope we continue to understand each other, support one another, and grow together. Whatever this year looks like, I hope we keep making the effort to be there for each other."
     }
   ],
 

@@ -342,21 +342,17 @@ function renderWishes() {
     card.tabIndex = 0;
     card.setAttribute("role", "button");
     card.setAttribute("aria-pressed", "false");
+    const num = String(idx + 1).padStart(2, "0");
 
     card.innerHTML = `
       <div class="wish-card-inner">
         <div class="wish-face wish-front">
-          <div class="wish-bow-badge" aria-hidden="true">
-            <svg viewBox="0 0 80 50" class="wish-bow-svg">
-              <ellipse cx="22" cy="25" rx="18" ry="14" fill="#ff3b6b" stroke="#5c2d42" stroke-width="4" />
-              <ellipse cx="58" cy="25" rx="18" ry="14" fill="#ff3b6b" stroke="#5c2d42" stroke-width="4" />
-              <circle cx="40" cy="25" r="10" fill="#ff6b95" stroke="#5c2d42" stroke-width="4" />
-            </svg>
-          </div>
+          <span class="wish-num-pill">${num}</span>
           <h3 class="wish-front-title">${escapeHTML(wish.frontTitle)}</h3>
           <span class="wish-tap-hint">Tap to reveal</span>
         </div>
         <div class="wish-face wish-back">
+          <span class="wish-back-num">${num}</span>
           <h3 class="wish-back-title">${escapeHTML(wish.backTitle)}</h3>
           <p class="wish-back-text">${escapeHTML(wish.backText)}</p>
         </div>
