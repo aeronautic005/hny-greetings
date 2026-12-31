@@ -20,9 +20,6 @@ A custom, pastel-pink **Hello Kitty–themed** Happy New Year 2027 greeting webs
 ### 12 Months of 2026 — Photo Scrapbook
 ![2026 Memories Gallery](screenshots/memories.png)
 
-### Love Letter & Drifting Bonus Photo Ribbons
-![Love Letter Section](screenshots/letter.png)
-
 ### Interactive 2027 Wishes Flip Cards
 ![2027 Wishes Flip Cards](screenshots/wishes.png)
 
