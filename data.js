@@ -125,7 +125,8 @@ const SITE_DATA = {
       subtitle: "Halfway through the year, still falling for you",
       emoji: "☁️",
       photos: [
-        { src: "", caption: "Cozy moments with my bebe", date: "Jun 2026" }
+        { src: "images/jun-1.jpg", caption: "Japanese date night in our cute kimonos 🏮👘💕", date: "Jun 2026" },
+        { src: "images/jun-2.jpg", caption: "The prettiest smile in floral pink, bebe 🌸💖", date: "Jun 2026" }
       ]
     },
     {
