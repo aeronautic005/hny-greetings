@@ -135,7 +135,10 @@ const SITE_DATA = {
       subtitle: "Rainy days made warm by you",
       emoji: "☔",
       photos: [
-        { src: "", caption: "Always my safe place 💖", date: "Jul 2026" }
+        { src: "images/jul-1.jpg", caption: "Hardest choice ever: picking our favorite photobooth shots 📸🎀", date: "Jul 2026" },
+        { src: "images/jul-2.jpg", caption: "Caught in your web, bebe 🕸️💕", date: "Jul 2026" },
+        { src: "images/jul-3.jpg", caption: "I love you sign with my favorite smile 🤟💖", date: "Jul 2026" },
+        { src: "images/jul-4.jpg", caption: "Matching fits & mirror selfie magic 🖤✨", date: "Jul 2026" }
       ]
     },
     {
