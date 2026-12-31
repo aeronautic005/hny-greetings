@@ -114,7 +114,9 @@ const SITE_DATA = {
       subtitle: "Sunny days & happy hearts",
       emoji: "🍓",
       photos: [
-        { src: "", caption: "My favorite person in the whole world", date: "May 2026" }
+        { src: "images/may-1.jpg", caption: "Another cute mirror selfie with my pretty bebe 🪞💕", date: "May 28, 2026" },
+        { src: "images/may-2.jpg", caption: "Arcade date with the cutest thumbs-up 👍🎮", date: "May 28, 2026" },
+        { src: "images/may-3.jpg", caption: "Silly & sweet photobooth round two! 📸💖", date: "May 28, 2026", fit: "contain" }
       ]
     },
     {
