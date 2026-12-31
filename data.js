@@ -1,0 +1,179 @@
+// ============================================================
+//  EASY CONFIGURATION FOR FIO'S HAPPY NEW YEAR 2027 WEBSITE
+//  Update your message, wishes, and monthly photos right here!
+// ============================================================
+
+const SITE_DATA = {
+  recipientName: "Fio",
+  petName: "bebe",
+  senderName: "Your Baby",
+  // Target midnight in local time (+08:00)
+  newYearTarget: "2027-01-01T00:00:00+08:00",
+
+  letter: {
+    salutation: "My Dearest Fio (my sweetest bebe),",
+    paragraphs: [
+      "Happy New Year, baby! As 2026 comes to a close, I just wanted to make something special for you to look back on all the little moments we shared this year.",
+      "Every single month with you has been my favorite chapter. Thank you for the laughs, the late-night talks, the cute dates, your endless patience, and for simply being you. You make even the most ordinary days feel magical.",
+      "Going into 2027, my biggest wish is to keep making more memories with you, holding your hand through every high and low, and loving you even more each day.",
+      "Here’s to another year of us, bebe. I love you so, so much! 🎀💕"
+    ],
+    signOff: "Forever yours,",
+    signature: "Your Baby 💕"
+  },
+
+  wishes: [
+    {
+      frontIcon: "🎀",
+      frontTitle: "Wish #1",
+      backTitle: "More Cute Dates",
+      backText: "More coffee runs, food trips, spontaneous adventures, and matching outfits with you in 2027!"
+    },
+    {
+      frontIcon: "🌸",
+      frontTitle: "Wish #2",
+      backTitle: "Endless Smiles",
+      backText: "I promise to keep making you laugh, hyping you up, and being your #1 fan every single day."
+    },
+    {
+      frontIcon: "🍓",
+      frontTitle: "Wish #3",
+      backTitle: "Cozy Moments",
+      backText: "More cuddles, movie nights, and quiet moments together where nothing else in the world matters."
+    },
+    {
+      frontIcon: "✨",
+      frontTitle: "Wish #4",
+      backTitle: "Your Big Dreams",
+      backText: "May 2027 bring you peace, good health, and every single dream your heart is wishing for, bebe."
+    },
+    {
+      frontIcon: "📸",
+      frontTitle: "Wish #5",
+      backTitle: "1,000+ New Photos",
+      backText: "Let's fill up our camera roll with even more silly selfies and unforgettable memories this year!"
+    },
+    {
+      frontIcon: "💖",
+      frontTitle: "Wish #6",
+      backTitle: "Always Us",
+      backText: "No matter what 2027 brings, I want to face every single day right by your side, Fio."
+    }
+  ],
+
+  // Add as many photos per month as you like!
+  // When you send your pictures, we will place them in `images/` and set `src: "images/jan-1.jpg"` etc.
+  // Leaving `src: ""` shows a cute Hello Kitty themed placeholder card until the photo is added.
+  months: [
+    {
+      id: "jan",
+      name: "January",
+      subtitle: "Starting the year sweet with you",
+      emoji: "❄️",
+      photos: [
+        { src: "", caption: "Our first favorite moment of 2026 💕", date: "Jan 2026" },
+        { src: "", caption: "Already smiling so much with you, bebe", date: "Jan 2026" }
+      ]
+    },
+    {
+      id: "feb",
+      name: "February",
+      subtitle: "Love month with my favorite person",
+      emoji: "💌",
+      photos: [
+        { src: "", caption: "My forever Valentine 🎀", date: "Feb 2026" },
+        { src: "", caption: "The cutest date ever", date: "Feb 2026" }
+      ]
+    },
+    {
+      id: "mar",
+      name: "March",
+      subtitle: "Blooming days & warm laughs",
+      emoji: "🌸",
+      photos: [
+        { src: "", caption: "Still obsessed with your smile", date: "Mar 2026" }
+      ]
+    },
+    {
+      id: "apr",
+      name: "April",
+      subtitle: "Sweet adventures together",
+      emoji: "🌷",
+      photos: [
+        { src: "", caption: "Everywhere is better with you, baby", date: "Apr 2026" }
+      ]
+    },
+    {
+      id: "may",
+      name: "May",
+      subtitle: "Sunny days & happy hearts",
+      emoji: "🍓",
+      photos: [
+        { src: "", caption: "My favorite person in the whole world", date: "May 2026" }
+      ]
+    },
+    {
+      id: "jun",
+      name: "June",
+      subtitle: "Halfway through the year, still falling for you",
+      emoji: "☁️",
+      photos: [
+        { src: "", caption: "Cozy moments with my bebe", date: "Jun 2026" }
+      ]
+    },
+    {
+      id: "jul",
+      name: "July",
+      subtitle: "Rainy days made warm by you",
+      emoji: "☔",
+      photos: [
+        { src: "", caption: "Always my safe place 💖", date: "Jul 2026" }
+      ]
+    },
+    {
+      id: "aug",
+      name: "August",
+      subtitle: "Little moments that mean everything",
+      emoji: "🎀",
+      photos: [
+        { src: "", caption: "Cutest duo energy ✨", date: "Aug 2026" }
+      ]
+    },
+    {
+      id: "sep",
+      name: "September",
+      subtitle: "Sweet memories & silly selfies",
+      emoji: "🧸",
+      photos: [
+        { src: "", caption: "Love this photo of us so much", date: "Sep 2026" }
+      ]
+    },
+    {
+      id: "oct",
+      name: "October",
+      subtitle: "Spooky cute & extra sweet",
+      emoji: "🍬",
+      photos: [
+        { src: "", caption: "No tricks, just the sweetest treat (you!)", date: "Oct 2026" }
+      ]
+    },
+    {
+      id: "nov",
+      name: "November",
+      subtitle: "Thankful for you every single day",
+      emoji: "🍰",
+      photos: [
+        { src: "", caption: "So grateful to have you, Fio", date: "Nov 2026" }
+      ]
+    },
+    {
+      id: "dec",
+      name: "December",
+      subtitle: "Ending 2026 with my favorite gift",
+      emoji: "🎄",
+      photos: [
+        { src: "", caption: "Ready to welcome 2027 with you! 🎆", date: "Dec 2026" }
+      ]
+    }
+  ]
+};

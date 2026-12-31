@@ -1,0 +1,374 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Happy New Year 2027, Fio! 🎀</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;700&family=Fredoka:wght@400;500;600;700&family=Quicksand:wght@500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Fireworks & Confetti Canvas -->
+  <canvas id="fx-canvas" aria-hidden="true"></canvas>
+
+  <!-- Floating Kawaii Background Charms -->
+  <div class="floating-charms" id="floating-charms" aria-hidden="true"></div>
+
+  <!-- =========================================================
+       INTRO ENVELOPE OVERLAY
+  ========================================================== -->
+  <div class="intro-overlay" id="intro-overlay" role="dialog" aria-modal="true" aria-label="New Year Surprise Envelope">
+    <div class="intro-card">
+      <!-- Peeking Cute Kitty Illustration -->
+      <div class="peeking-kitty" aria-hidden="true">
+        <svg viewBox="0 0 220 145" class="kitty-svg">
+          <!-- Ears -->
+          <path d="M46 65 L34 18 Q58 22 76 44 Z" fill="#ffffff" stroke="#5c2d42" stroke-width="4.5" stroke-linejoin="round" />
+          <path d="M48 54 L42 29 Q56 32 67 44 Z" fill="#ffd1e3" />
+          <path d="M174 65 L186 18 Q162 22 144 44 Z" fill="#ffffff" stroke="#5c2d42" stroke-width="4.5" stroke-linejoin="round" />
+          <path d="M172 54 L178 29 Q164 32 153 44 Z" fill="#ffd1e3" />
+          <!-- Head -->
+          <ellipse cx="110" cy="88" rx="76" ry="54" fill="#ffffff" stroke="#5c2d42" stroke-width="4.5" />
+          <!-- Signature Red/Pink Bow on Right Ear -->
+          <g transform="translate(150, 38) rotate(18)">
+            <ellipse cx="-18" cy="0" rx="18" ry="13" fill="#ff3b6b" stroke="#5c2d42" stroke-width="3.5" />
+            <ellipse cx="18" cy="0" rx="18" ry="13" fill="#ff3b6b" stroke="#5c2d42" stroke-width="3.5" />
+            <circle cx="-13" cy="0" r="5" fill="#ff7aa0" />
+            <circle cx="13" cy="0" r="5" fill="#ff7aa0" />
+            <circle cx="0" cy="0" r="9.5" fill="#ff5c8a" stroke="#5c2d42" stroke-width="3.5" />
+          </g>
+          <!-- Eyes -->
+          <ellipse cx="77" cy="92" rx="6.5" ry="8.5" fill="#5c2d42" />
+          <circle cx="75" cy="89" r="2.2" fill="#ffffff" />
+          <ellipse cx="143" cy="92" rx="6.5" ry="8.5" fill="#5c2d42" />
+          <circle cx="141" cy="89" r="2.2" fill="#ffffff" />
+          <!-- Blush -->
+          <ellipse cx="60" cy="104" rx="10" ry="6" fill="#ffb3cf" opacity="0.8" />
+          <ellipse cx="160" cy="104" rx="10" ry="6" fill="#ffb3cf" opacity="0.8" />
+          <!-- Yellow Nose -->
+          <ellipse cx="110" cy="101" rx="7.5" ry="5.5" fill="#ffd447" stroke="#5c2d42" stroke-width="3" />
+          <!-- Whiskers -->
+          <g stroke="#5c2d42" stroke-width="3.5" stroke-linecap="round">
+            <line x1="22" y1="84" x2="46" y2="88" />
+            <line x1="18" y1="98" x2="45" y2="98" />
+            <line x1="24" y1="112" x2="48" y2="108" />
+            <line x1="198" y1="84" x2="174" y2="88" />
+            <line x1="202" y1="98" x2="175" y2="98" />
+            <line x1="196" y1="112" x2="172" y2="108" />
+          </g>
+          <!-- Little Paws -->
+          <ellipse cx="68" cy="138" rx="14" ry="9" fill="#ffffff" stroke="#5c2d42" stroke-width="4" />
+          <ellipse cx="152" cy="138" rx="14" ry="9" fill="#ffffff" stroke="#5c2d42" stroke-width="4" />
+        </svg>
+      </div>
+
+      <div class="envelope-box" id="open-envelope-btn" tabindex="0" role="button" aria-label="Open New Year Surprise">
+        <div class="envelope-flap"></div>
+        <div class="envelope-seal">
+          <!-- Cute Bow Seal -->
+          <svg viewBox="0 0 80 50" class="bow-icon">
+            <ellipse cx="22" cy="25" rx="18" ry="14" fill="#ff3b6b" stroke="#5c2d42" stroke-width="3.5" />
+            <ellipse cx="58" cy="25" rx="18" ry="14" fill="#ff3b6b" stroke="#5c2d42" stroke-width="3.5" />
+            <circle cx="40" cy="25" r="10" fill="#ff6b95" stroke="#5c2d42" stroke-width="3.5" />
+          </svg>
+        </div>
+        <div class="envelope-label">
+          <span class="envelope-to">For My Sweetest Bebe, Fio 🎀</span>
+          <span class="envelope-sub">A little 2026 → 2027 surprise for you</span>
+        </div>
+      </div>
+
+      <button class="btn-primary btn-open-surprise" id="open-surprise-btn">
+        <span>Tap to Open Surprise</span>
+        <span class="sparkle-inline">✨</span>
+      </button>
+    </div>
+  </div>
+
+  <!-- =========================================================
+       STICKY KAWAII NAVIGATION
+  ========================================================== -->
+  <header class="site-header" id="site-header">
+    <nav class="nav-pill" aria-label="Main navigation">
+      <a href="#hero" class="nav-brand">
+        <span class="brand-bow" aria-hidden="true">🎀</span>
+        <span>Fio's 2027</span>
+      </a>
+      <div class="nav-links">
+        <a href="#memories">2026 Memories</a>
+        <a href="#letter">My Letter</a>
+        <a href="#wishes">2027 Wishes</a>
+      </div>
+      <button class="btn-mini-fx" id="nav-fireworks-btn" title="Pop Fireworks!">
+        🎆 Pop!
+      </button>
+    </nav>
+  </header>
+
+  <main>
+    <!-- =========================================================
+         HERO SECTION
+    ========================================================== -->
+    <section class="hero-section" id="hero">
+      <div class="container hero-inner">
+        <div class="hero-badge">✨ Goodbye 2026 • Hello 2027 ✨</div>
+
+        <!-- Cute Hero Kitty Mascot -->
+        <div class="hero-mascot" aria-hidden="true">
+          <svg viewBox="0 0 240 205" class="hero-kitty-svg">
+            <!-- Party Sparkles -->
+            <path d="M26 42 L30 30 L34 42 L46 46 L34 50 L30 62 L26 50 L14 46 Z" fill="#ffd447" />
+            <path d="M206 34 L209 25 L212 34 L221 37 L212 40 L209 49 L206 40 L197 37 Z" fill="#ff5c93" />
+            <circle cx="42" cy="148" r="5" fill="#ff9ec4" />
+            <circle cx="204" cy="140" r="6" fill="#ffd447" />
+            <!-- Body / Pink Dress -->
+            <path d="M74 148 Q120 132 166 148 L178 192 Q120 202 62 192 Z" fill="#ff85b3" stroke="#5c2d42" stroke-width="4.5" stroke-linejoin="round" />
+            <!-- Dress Collar -->
+            <path d="M92 146 Q106 164 120 150 Q134 164 148 146" fill="#ffffff" stroke="#5c2d42" stroke-width="3.5" stroke-linejoin="round" />
+            <!-- Little Heart held in paws -->
+            <path d="M120 183 C120 183 102 171 102 161 C102 155 107 151 112 151 C116 151 119 154 120 157 C121 154 124 151 128 151 C133 151 138 155 138 161 C138 171 120 183 120 183 Z" fill="#ff3b6b" stroke="#5c2d42" stroke-width="3" />
+            <!-- Paws -->
+            <ellipse cx="96" cy="164" rx="12" ry="9" fill="#ffffff" stroke="#5c2d42" stroke-width="3.5" />
+            <ellipse cx="144" cy="164" rx="12" ry="9" fill="#ffffff" stroke="#5c2d42" stroke-width="3.5" />
+            <!-- Ears -->
+            <path d="M56 76 L44 26 Q70 30 88 54 Z" fill="#ffffff" stroke="#5c2d42" stroke-width="4.5" stroke-linejoin="round" />
+            <path d="M58 64 L52 38 Q67 41 78 54 Z" fill="#ffd1e3" />
+            <path d="M184 76 L196 26 Q170 30 152 54 Z" fill="#ffffff" stroke="#5c2d42" stroke-width="4.5" stroke-linejoin="round" />
+            <path d="M182 64 L188 38 Q173 41 162 54 Z" fill="#ffd1e3" />
+            <!-- Head -->
+            <ellipse cx="120" cy="98" rx="76" ry="54" fill="#ffffff" stroke="#5c2d42" stroke-width="4.5" />
+            <!-- Signature Bow -->
+            <g transform="translate(160, 48) rotate(18)">
+              <ellipse cx="-19" cy="0" rx="19" ry="13.5" fill="#ff3b6b" stroke="#5c2d42" stroke-width="3.5" />
+              <ellipse cx="19" cy="0" rx="19" ry="13.5" fill="#ff3b6b" stroke="#5c2d42" stroke-width="3.5" />
+              <circle cx="-13" cy="0" r="5" fill="#ff85a9" />
+              <circle cx="13" cy="0" r="5" fill="#ff85a9" />
+              <circle cx="0" cy="0" r="9.5" fill="#ff5c8a" stroke="#5c2d42" stroke-width="3.5" />
+            </g>
+            <!-- Eyes -->
+            <ellipse cx="87" cy="102" rx="6.5" ry="8.5" fill="#5c2d42" />
+            <circle cx="85" cy="99" r="2.2" fill="#ffffff" />
+            <ellipse cx="153" cy="102" rx="6.5" ry="8.5" fill="#5c2d42" />
+            <circle cx="151" cy="99" r="2.2" fill="#ffffff" />
+            <!-- Blush -->
+            <ellipse cx="70" cy="114" rx="10" ry="6" fill="#ffb3cf" opacity="0.85" />
+            <ellipse cx="170" cy="114" rx="10" ry="6" fill="#ffb3cf" opacity="0.85" />
+            <!-- Nose -->
+            <ellipse cx="120" cy="111" rx="7.5" ry="5.5" fill="#ffd447" stroke="#5c2d42" stroke-width="3" />
+            <!-- Whiskers -->
+            <g stroke="#5c2d42" stroke-width="3.5" stroke-linecap="round">
+              <line x1="32" y1="94" x2="56" y2="98" />
+              <line x1="28" y1="108" x2="55" y2="108" />
+              <line x1="34" y1="122" x2="58" y2="118" />
+              <line x1="208" y1="94" x2="184" y2="98" />
+              <line x1="212" y1="108" x2="185" y2="108" />
+              <line x1="206" y1="122" x2="182" y2="118" />
+            </g>
+          </svg>
+        </div>
+
+        <h1 class="hero-title">
+          Happy New Year <span class="year-pop">2027</span>,<br />
+          <span class="name-highlight" id="hero-name">Fio!</span> 🎀
+        </h1>
+
+        <p class="hero-subtitle">
+          To my sweetest <span id="hero-petname">bebe</span> — thank you for filling every single month of 2026 with love, laughter, and the cutest memories.
+        </p>
+
+        <!-- Live Countdown Card -->
+        <div class="countdown-card" id="countdown-card">
+          <div class="countdown-label" id="countdown-label">✨ Counting down to 2027 with you ✨</div>
+          <div class="countdown-grid" id="countdown-grid">
+            <div class="time-pill">
+              <span class="time-num" id="cd-hours">00</span>
+              <span class="time-unit">Hours</span>
+            </div>
+            <div class="time-sep">:</div>
+            <div class="time-pill">
+              <span class="time-num" id="cd-mins">00</span>
+              <span class="time-unit">Minutes</span>
+            </div>
+            <div class="time-sep">:</div>
+            <div class="time-pill">
+              <span class="time-num" id="cd-secs">00</span>
+              <span class="time-unit">Seconds</span>
+            </div>
+          </div>
+          <div class="celebration-banner hidden" id="celebration-banner">
+            🎉 HAPPY NEW YEAR 2027, MY BEBE! 🎉
+          </div>
+        </div>
+
+        <div class="hero-actions">
+          <a href="#memories" class="btn-primary">See Our 2026 Memories 📸</a>
+          <button class="btn-secondary" id="hero-fireworks-btn">Launch Fireworks 🎆</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Cute Scalloped Divider -->
+    <div class="bow-divider" aria-hidden="true">
+      <span class="divider-line"></span>
+      <span class="divider-emblem">🎀 ✨ 💖 ✨ 🎀</span>
+      <span class="divider-line"></span>
+    </div>
+
+    <!-- =========================================================
+         2026 MONTH-BY-MONTH MEMORY GALLERY
+    ========================================================== -->
+    <section class="memories-section" id="memories">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">📸 Our 2026 Scrapbook</span>
+          <h2 class="section-title">12 Months of Us</h2>
+          <p class="section-desc">
+            Every month of 2026 had its own little magic because I got to spend it with you, baby. Pick a month or scroll through our whole year!
+          </p>
+        </div>
+
+        <!-- Month Filter Pills -->
+        <div class="month-filter-wrap reveal">
+          <div class="month-filters" id="month-filters" role="tablist" aria-label="Filter memories by month">
+            <!-- Populated by script.js -->
+          </div>
+        </div>
+
+        <!-- Month-by-Month Gallery Container -->
+        <div class="months-container" id="months-container">
+          <!-- Populated by script.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Cute Divider -->
+    <div class="bow-divider" aria-hidden="true">
+      <span class="divider-line"></span>
+      <span class="divider-emblem">💌 🎀 💌</span>
+      <span class="divider-line"></span>
+    </div>
+
+    <!-- =========================================================
+         HEARTFELT NEW YEAR LETTER
+    ========================================================== -->
+    <section class="letter-section" id="letter">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">💌 From My Heart to Yours</span>
+          <h2 class="section-title">A Little Note for My Bebe</h2>
+        </div>
+
+        <article class="stationery-card reveal">
+          <div class="stationery-tape tape-left" aria-hidden="true"></div>
+          <div class="stationery-tape tape-right" aria-hidden="true"></div>
+
+          <div class="stationery-header">
+            <div class="stationery-stamp" aria-hidden="true">
+              <span>🎀</span>
+              <small>2027</small>
+            </div>
+            <div class="stationery-meta">
+              <span class="meta-pill">Date: Dec 31, 2026 → Jan 1, 2027</span>
+              <span class="meta-pill">To: My Favorite Person</span>
+            </div>
+          </div>
+
+          <div class="letter-body" id="letter-body">
+            <!-- Populated by script.js -->
+          </div>
+
+          <div class="letter-footer">
+            <div class="letter-signoff" id="letter-signoff"></div>
+            <div class="letter-signature" id="letter-signature"></div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Cute Divider -->
+    <div class="bow-divider" aria-hidden="true">
+      <span class="divider-line"></span>
+      <span class="divider-emblem">🌸 ✨ 🎀 ✨ 🌸</span>
+      <span class="divider-line"></span>
+    </div>
+
+    <!-- =========================================================
+         2027 WISHES & PROMISES (FLIP CARDS)
+    ========================================================== -->
+    <section class="wishes-section" id="wishes">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-tag">✨ Tap Each Card to Flip</span>
+          <h2 class="section-title">My 2027 Wishes for Us</h2>
+          <p class="section-desc">
+            Little promises and cute wishes I’m manifesting for us this coming year, Fio!
+          </p>
+        </div>
+
+        <div class="wishes-grid" id="wishes-grid">
+          <!-- Populated by script.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- =========================================================
+         INTERACTIVE FINALE (HUG & KISS COUNTER)
+    ========================================================== -->
+    <section class="finale-section">
+      <div class="container">
+        <div class="finale-card reveal">
+          <div class="finale-bows" aria-hidden="true">🎀 💖 🎀</div>
+          <h2 class="finale-title">Cheers to 2027, My Bebe!</h2>
+          <p class="finale-text">
+            Tap the button below whenever you want a virtual New Year hug, kiss, and a sky full of pink fireworks!
+          </p>
+
+          <div class="finale-actions">
+            <button class="btn-primary btn-hug" id="send-hug-btn">
+              <span>Send a New Year Hug & Kiss</span>
+              <span>💋</span>
+            </button>
+          </div>
+
+          <div class="hug-counter-pill" id="hug-counter-pill">
+            Hugs & Kisses Sent: <strong id="hug-count">0</strong> 💕
+          </div>
+          <p class="hug-message" id="hug-message" aria-live="polite"></p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>Made with all my love for <strong>Fio</strong> 🎀 • Welcome 2027 ✨</p>
+  </footer>
+
+  <!-- =========================================================
+       PHOTO LIGHTBOX MODAL
+  ========================================================== -->
+  <div class="lightbox hidden" id="lightbox" role="dialog" aria-modal="true" aria-label="Photo Viewer">
+    <div class="lightbox-backdrop" id="lightbox-backdrop"></div>
+    <div class="lightbox-content">
+      <button class="lightbox-close" id="lightbox-close" aria-label="Close photo">✕</button>
+      <button class="lightbox-nav lightbox-prev" id="lightbox-prev" aria-label="Previous photo">‹</button>
+      <div class="lightbox-polaroid">
+        <div class="lightbox-media" id="lightbox-media"></div>
+        <div class="lightbox-meta">
+          <span class="lightbox-month-badge" id="lightbox-month"></span>
+          <span class="lightbox-date" id="lightbox-date"></span>
+        </div>
+        <p class="lightbox-caption" id="lightbox-caption"></p>
+      </div>
+      <button class="lightbox-nav lightbox-next" id="lightbox-next" aria-label="Next photo">›</button>
+    </div>
+  </div>
+
+  <script src="data.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
