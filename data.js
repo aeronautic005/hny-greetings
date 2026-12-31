@@ -170,7 +170,9 @@ const SITE_DATA = {
         { src: "images/oct-1.jpg", caption: "Cheesiest grins with my baby 😁💕", date: "Oct 2026" },
         { src: "images/oct-2.jpg", caption: "Cute pouty kisses in warm lighting 💋✨", date: "Oct 2026" },
         { src: "images/oct-3.jpg", caption: "Twin glasses, mustache & a pink bow filter 🎀🥸", date: "Oct 2026" },
-        { src: "images/oct-4.jpg", caption: "Abelardo's Café mirror date with my pretty bebe ☕💖", date: "Oct 2026" }
+        { src: "images/oct-4.jpg", caption: "Abelardo's Café mirror date with my pretty bebe ☕💖", date: "Oct 2026" },
+        { src: "images/oct-5.jpg", caption: "Official lippie swatch tester for my baby 💄💅💕", date: "Oct 2026" },
+        { src: "images/oct-6.jpg", caption: "Cute cap & the brightest smiles together 🧢✨", date: "Oct 2026" }
       ]
     },
     {
