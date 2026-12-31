@@ -181,7 +181,10 @@ const SITE_DATA = {
       subtitle: "Thankful for you every single day",
       emoji: "🍰",
       photos: [
-        { src: "", caption: "So grateful to have you, Fio", date: "Nov 2026" }
+        { src: "images/nov-1.jpg", caption: "Yummy café & dinner date with my baby 🍽️💕", date: "Nov 2026" },
+        { src: "images/nov-2.jpg", caption: "Matching white fits & the prettiest polka-dot top 🤍🎀", date: "Nov 2026" },
+        { src: "images/nov-3.jpg", caption: "Back at Oldmoon Studio picking our faves 📸✨", date: "Nov 2026" },
+        { src: "images/nov-4.jpg", caption: "Always holding you close, Fio 💖", date: "Nov 2026" }
       ]
     },
     {
