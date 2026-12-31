@@ -92,7 +92,10 @@ const SITE_DATA = {
       subtitle: "Blooming days & warm laughs",
       emoji: "🌸",
       photos: [
-        { src: "", caption: "Still obsessed with your smile", date: "Mar 2026" }
+        { src: "images/mar-1.jpg", caption: "Under the pink blossoms with my favorite view 🌸💕", date: "Mar 2026" },
+        { src: "images/mar-2.jpg", caption: "Tightest hugs for my bebe 🤍", date: "Mar 2026" },
+        { src: "images/mar-3.jpg", caption: "Always protecting my baby ✨", date: "Mar 2026" },
+        { src: "images/mar-4.jpg", caption: "Our cutest pink photobooth strip 🎀📸", date: "Mar 20, 2026", fit: "contain" }
       ]
     },
     {
