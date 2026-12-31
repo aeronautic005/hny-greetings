@@ -104,7 +104,8 @@ const SITE_DATA = {
       subtitle: "Sweet adventures together",
       emoji: "🌷",
       photos: [
-        { src: "", caption: "Everywhere is better with you, baby", date: "Apr 2026" }
+        { src: "images/apr-1.jpg", caption: "Always lookin' good with my bebe ☕✌️", date: "Apr 2026" },
+        { src: "images/apr-2.jpg", caption: "My favorite pouty baby 💕", date: "Apr 2026" }
       ]
     },
     {
